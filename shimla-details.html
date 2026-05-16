@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shimla Manali Trip</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="dark">
+
+<div class="share-btn" onclick="sharePage()">
+  <i class="fas fa-share-alt"></i>
+</div>
+
+<div class="details-header">
+  <img src="images/logo.png">
+  <h2>Fun Tours & Travels</h2>
+</div>
+
+<div class="details-hero">
+  <img src="images/shimla1.jpg">
+</div>
+
+<div class="details-container">
+
+<h1>Shimla Kullu Manali Trip ❄️</h1>
+
+<select class="date-select">
+  <option>June 10, 2026</option>
+  <option>June 20, 2026</option>
+</select>
+
+<p>Experience snow, mountains & adventure.</p>
+
+<div class="scroll-gallery">
+  <img src="images/shimla1.jpg" onclick="openLightbox(this.src)">
+  <img src="images/kullu.jpg" onclick="openLightbox(this.src)">
+  <img src="images/manali1.jpg" onclick="openLightbox(this.src)">
+</div>
+
+<div class="accordion-row">
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">
+      📍 Itinerary <span class="arrow">⌄</span>
+    </div>
+    <div class="acc-content">
+      Day 1: Shimla<br>
+      Day 2: Kullu<br>
+      Day 3: Manali
+    </div>
+  </div>
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">
+      💰 Cost Includes <span class="arrow">⌄</span>
+    </div>
+    <div class="acc-content">
+      Hotel, Meals, Travel
+    </div>
+  </div>
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">
+      ⚠️ Instructions <span class="arrow">⌄</span>
+    </div>
+    <div class="acc-content">
+      Carry warm clothes
+    </div>
+  </div>
+
+</div>
+
+</div>
+
+<div class="booking-bar">
+  <span>₹9500</span>
+  <button onclick="bookNow()">Book Now</button>
+</div>
+
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+</body>
+</html>

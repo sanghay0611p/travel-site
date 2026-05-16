@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <title>Goa Private Tour</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body class="dark">
+    <div class="share-btn" onclick="sharePage()">
+  <i class="fas fa-share-alt"></i>
+</div>
+
+<!-- HEADER -->
+<div class="details-header">
+  <img src="images/logo.png">
+  <h2>Fun Tours & Travels</h2>
+</div>
+
+<!-- HERO -->
+<div class="details-hero">
+  <img src="images/goa2.jpg">
+</div>
+
+<div class="details-container">
+
+  <h1>Goa Private Tour 🌴</h1>
+
+  <!-- DATE -->
+  <select class="date-select">
+    <option>Select Your Preferred Date</option>
+    <option>Any Weekend</option>
+    <option>Custom Date (On Request)</option>
+  </select>
+
+  <!-- DESCRIPTION -->
+  <p>
+    Experience Goa in your own style with our private tour. Enjoy flexibility, comfort, and personalized travel plans tailored just for you.
+  </p>
+
+  <!-- SCROLL IMAGES -->
+  <div class="scroll-gallery">
+    <img src="images/goa1.jpg">
+    <img src="images/goa2.jpg">
+    <img src="images/goa3.jpg">
+    <img src="images/goa4.jpg">
+  </div>
+
+  <!-- PREMIUM ACCORDION -->
+  <div class="accordion-row">
+
+    <div class="acc-item">
+      <div class="acc-title" onclick="toggleAcc(this)">
+        📍 Custom Itinerary <span class="arrow">⌄</span>
+      </div>
+      <div class="acc-content">
+        Flexible plan based on your preference.<br>
+        Beaches, nightlife, water sports — you choose!
+      </div>
+    </div>
+
+    <div class="acc-item">
+      <div class="acc-title" onclick="toggleAcc(this)">
+        💎 Premium Includes <span class="arrow">⌄</span>
+      </div>
+      <div class="acc-content">
+        Private Cab, Premium Hotel, Meals, Guide
+      </div>
+    </div>
+
+    <div class="acc-item">
+      <div class="acc-title" onclick="toggleAcc(this)">
+        ⚠️ Important Info <span class="arrow">⌄</span>
+      </div>
+      <div class="acc-content">
+        Booking in advance required. Custom changes allowed.
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- STICKY BOOKING BAR -->
+<div class="booking-bar">
+  <span>₹9000</span>
+  <button>Book Private Tour</button>
+</div>
+
+</body>
+</html>

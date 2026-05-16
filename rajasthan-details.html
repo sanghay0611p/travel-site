@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rajasthan Trip</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+
+  <!-- ICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="dark">
+
+<div class="share-btn" onclick="sharePage()">
+  <i class="fas fa-share-alt"></i>
+</div>
+
+<div class="details-header">
+  <img src="images/logo.png">
+  <h2>Fun Tours & Travels</h2>
+</div>
+
+<div class="details-hero">
+  <img src="images/raj1.jpg">
+</div>
+
+<div class="details-container">
+
+<h1>Rajasthan Desert Trip 🏜️</h1>
+
+<select class="date-select">
+  <option>May 5, 2026</option>
+  <option>May 12, 2026</option>
+</select>
+
+<p>Explore deserts, forts and royal heritage of Rajasthan.</p>
+
+<div class="scroll-gallery">
+  <img src="images/raj1.jpg" onclick="openLightbox(this.src)">
+  <img src="images/raj2.jpg" onclick="openLightbox(this.src)">
+</div>
+
+<div class="accordion-row">
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">
+      📍 Itinerary <span class="arrow">⌄</span>
+    </div>
+    <div class="acc-content">
+      Day 1: Jaipur<br>
+      Day 2: Jaisalmer<br>
+      Day 3: Desert Safari
+    </div>
+  </div>
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">
+      💰 Cost Includes <span class="arrow">⌄</span>
+    </div>
+    <div class="acc-content">
+      Hotel, Meals, Transport
+    </div>
+  </div>
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">
+      ⚠️ Instructions <span class="arrow">⌄</span>
+    </div>
+    <div class="acc-content">
+      Carry ID proof, follow timing
+    </div>
+  </div>
+
+</div>
+
+</div>
+
+<div class="booking-bar">
+  <span>₹8500</span>
+  <button onclick="bookNow()">Book Now</button>
+</div>
+
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+</body>
+</html>

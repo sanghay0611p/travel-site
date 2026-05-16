@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <title>Goa Trip Details</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="dark">
+    <div class="share-btn" onclick="sharePage()">
+  <i class="fas fa-share-alt"></i>
+</div>
+
+<!-- HEADER -->
+<div class="details-header">
+  <img src="images/logo.png">
+  <h2>Fun Tours & Travels</h2>
+</div>
+
+<!-- TOP IMAGE -->
+<div class="details-hero">
+  <img src="images/goa.jpg">
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="details-container">
+
+  <h1>Goa Group Trip 🌴</h1>
+
+  <!-- DATE DROPDOWN -->
+  <select class="date-select">
+    <option>Select Date</option>
+    <option>April 16, 2026</option>
+    <option>April 20, 2026</option>
+  </select>
+
+  <!-- DESCRIPTION -->
+  <p>
+    Enjoy beaches, nightlife, and unforgettable vibes in Goa with our perfectly planned trip.
+  </p>
+
+  <!-- HORIZONTAL SCROLL IMAGES -->
+  <div class="scroll-gallery">
+    <img src="images/goa1.jpg">
+    <img src="images/goa2.jpg">
+    <img src="images/goa3.jpg">
+    <img src="images/goa4.jpg">
+  </div>
+<div class="accordion-row">
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">
+      📍 Itinerary 
+      <span class="arrow">⌄</span>
+    </div>
+    <div class="acc-content">
+      Day 1: Arrival & Beach Visit<br>
+      Day 2: Sightseeing & Party<br>
+      Day 3: Checkout
+    </div>
+  </div>
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">
+      💰 Cost Includes 
+      <span class="arrow">⌄</span>
+    </div>
+    <div class="acc-content">
+      Hotel, Transport, Meals
+    </div>
+  </div>
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">
+      ⚠️ Instructions 
+      <span class="arrow">⌄</span>
+    </div>
+    <div class="acc-content">
+      Carry ID proof. Follow timings strictly.
+    </div>
+  </div>
+
+</div>
+
+<!-- STICKY BOOKING BAR -->
+<div class="booking-bar">
+  <span>₹6400</span>
+  <button>Book Now</button>
+</div>
+
+</body>
+</html>

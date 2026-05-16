@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bodhgaya Trip</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="dark">
+
+<div class="share-btn" onclick="sharePage()">
+  <i class="fas fa-share-alt"></i>
+</div>
+
+<div class="details-header">
+  <img src="images/logo.png">
+  <h2>Fun Tours & Travels</h2>
+</div>
+
+<div class="details-hero">
+  <img src="images/bodhgaya.jpg">
+</div>
+
+<div class="details-container">
+
+<h1>Bodhgaya Group Trip 🧘</h1>
+
+<select class="date-select">
+  <option>Select Date</option>
+  <option>May 2, 2026</option>
+  <option>May 10, 2026</option>
+</select>
+
+<p>Visit the sacred place where Lord Buddha attained enlightenment.</p>
+
+<div class="scroll-gallery">
+  <img src="images/b1.jpg" onclick="openLightbox(this.src)">
+  <img src="images/b2.jpg" onclick="openLightbox(this.src)">
+  <img src="images/b3.jpg" onclick="openLightbox(this.src)">
+</div>
+
+<!-- ACCORDION -->
+<div class="accordion-row">
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">📍 Itinerary <span class="arrow">⌄</span></div>
+    <div class="acc-content">Day 1: Arrival<br>Day 2: Temple Visit<br>Day 3: Return</div>
+  </div>
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">💰 Cost Includes <span class="arrow">⌄</span></div>
+    <div class="acc-content">Hotel, Meals, Travel</div>
+  </div>
+
+  <div class="acc-item">
+    <div class="acc-title" onclick="toggleAcc(this)">⚠️ Instructions <span class="arrow">⌄</span></div>
+    <div class="acc-content">Carry ID proof</div>
+  </div>
+
+</div>
+
+</div>
+
+<div class="booking-bar">
+  <span>₹5000</span>
+  <button onclick="bookNow()">Book Now</button>
+</div>
+
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+</body>
+</html>

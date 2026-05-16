@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shimla Kullu Manali Private Tour</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JS -->
+  <script src="js/script.js" defer></script>
+
+  <!-- ICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="dark">
+
+<!-- 🔗 SHARE BUTTON -->
+<div class="share-btn" onclick="sharePage()">
+  <i class="fas fa-share-alt"></i>
+</div>
+
+<!-- 🔝 HEADER -->
+<div class="details-header">
+  <img src="images/logo.png">
+  <h2>Fun Tours & Travels</h2>
+</div>
+
+<!-- 🖼 HERO IMAGE -->
+<div class="details-hero">
+  <img src="images/shimla1.jpg">
+</div>
+
+<!-- 📦 MAIN CONTENT -->
+<div class="details-container">
+
+  <h1>Shimla Kullu Manali Private Tour 💎</h1>
+
+  <!-- DATE -->
+  <select class="date-select">
+    <option>Select Your Date</option>
+    <option>Any Weekend</option>
+    <option>Custom Plan</option>
+  </select>
+
+  <!-- DESCRIPTION -->
+  <p>
+    Enjoy a premium private tour covering Shimla, Kullu, and Manali with full flexibility,
+    private cab, luxury stays and unforgettable mountain views.
+  </p>
+
+  <!-- 📸 SCROLL GALLERY -->
+  <div class="scroll-gallery">
+    <img src="images/shimla1.jpg" onclick="openLightbox(this.src)">
+    <img src="images/kullu.jpg" onclick="openLightbox(this.src)">
+    <img src="images/manali1.jpg" onclick="openLightbox(this.src)">
+    <img src="images/manali2.jpg" onclick="openLightbox(this.src)">
+  </div>
+
+  <!-- 🔥 PREMIUM ACCORDION -->
+  <div class="accordion-row">
+
+    <div class="acc-item">
+      <div class="acc-title" onclick="toggleAcc(this)">
+        📍 Custom Itinerary <span class="arrow">⌄</span>
+      </div>
+      <div class="acc-content">
+        Day 1: Delhi to Shimla<br>
+        Day 2: Shimla Sightseeing<br>
+        Day 3: Kullu Valley<br>
+        Day 4: Manali Exploration<br>
+        Day 5: Return Journey
+      </div>
+    </div>
+
+    <div class="acc-item">
+      <div class="acc-title" onclick="toggleAcc(this)">
+        💎 Premium Includes <span class="arrow">⌄</span>
+      </div>
+      <div class="acc-content">
+        Private Cab, Luxury Hotels, Meals, Sightseeing, Guide
+      </div>
+    </div>
+
+    <div class="acc-item">
+      <div class="acc-title" onclick="toggleAcc(this)">
+        ⚠️ Instructions <span class="arrow">⌄</span>
+      </div>
+      <div class="acc-content">
+        Carry warm clothes, valid ID proof and follow schedule timings.
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- 💰 STICKY BOOKING BAR -->
+<div class="booking-bar">
+  <span>₹12000</span>
+  <button onclick="bookNow()">Book Private Tour</button>
+</div>
+
+<!-- 🔍 LIGHTBOX -->
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+</body>
+</html>

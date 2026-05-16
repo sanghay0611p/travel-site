@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bodhgaya Private Tour</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JS -->
+  <script src="js/script.js" defer></script>
+
+  <!-- ICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="dark">
+
+<!-- 🔗 SHARE BUTTON -->
+<div class="share-btn" onclick="sharePage()">
+  <i class="fas fa-share-alt"></i>
+</div>
+
+<!-- 🔝 HEADER -->
+<div class="details-header">
+  <img src="images/logo.png">
+  <h2>Fun Tours & Travels</h2>
+</div>
+
+<!-- 🖼 HERO IMAGE -->
+<div class="details-hero">
+  <img src="images/bodhgaya.jpg">
+</div>
+
+<!-- 📦 CONTENT -->
+<div class="details-container">
+
+  <h1>Bodhgaya Private Tour 🧘💎</h1>
+
+  <!-- DATE -->
+  <select class="date-select">
+    <option>Select Your Date</option>
+    <option>Any Weekend</option>
+    <option>Custom Plan</option>
+  </select>
+
+  <!-- DESCRIPTION -->
+  <p>
+    Experience peace and spirituality with a private Bodhgaya tour. 
+    Enjoy a calm journey with personalized plans, comfortable stay, and guided temple visits.
+  </p>
+
+  <!-- 📸 IMAGE GALLERY -->
+  <div class="scroll-gallery">
+    <img src="images/b1.jpg" onclick="openLightbox(this.src)">
+    <img src="images/b2.jpg" onclick="openLightbox(this.src)">
+    <img src="images/b3.jpg" onclick="openLightbox(this.src)">
+  </div>
+
+  <!-- 🔥 ACCORDION -->
+  <div class="accordion-row">
+
+    <div class="acc-item">
+      <div class="acc-title" onclick="toggleAcc(this)">
+        📍 Custom Itinerary <span class="arrow">⌄</span>
+      </div>
+      <div class="acc-content">
+        Day 1: Arrival & Hotel Check-in<br>
+        Day 2: Mahabodhi Temple Visit & Meditation<br>
+        Day 3: Local Sightseeing & Return
+      </div>
+    </div>
+
+    <div class="acc-item">
+      <div class="acc-title" onclick="toggleAcc(this)">
+        💎 Premium Includes <span class="arrow">⌄</span>
+      </div>
+      <div class="acc-content">
+        Private Cab, Comfortable Hotel Stay, Meals, Guided Temple Tour
+      </div>
+    </div>
+
+    <div class="acc-item">
+      <div class="acc-title" onclick="toggleAcc(this)">
+        ⚠️ Instructions <span class="arrow">⌄</span>
+      </div>
+      <div class="acc-content">
+        Maintain silence in temple areas. Carry ID proof and follow local guidelines.
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- 💰 BOOKING BAR -->
+<div class="booking-bar">
+  <span>₹7500</span>
+  <button onclick="bookNow()">Book Private Tour</button>
+</div>
+
+<!-- 🔍 LIGHTBOX -->
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+</body>
+</html>
